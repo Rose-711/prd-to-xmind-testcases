@@ -1,6 +1,23 @@
 .DS_Store
 **/.DS_Store
 Thumbs.db
+
+# Local PRD / requirement files. Keep only the placeholder README.
+requirements/*
+!requirements/README.md
+
+# Generated test artifacts
+*.md.tmp
+*.xmind
+*.xlsx
+*.xls
+*.csv
+*.opml
+
+# Office temporary files
+~$*
+
+# Editor / IDE files
 *.tmp
 *.swp
 .vscode/

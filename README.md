@@ -1,4 +1,4 @@
-﻿# prd-to-xmind-testcases
+# prd-to-xmind-testcases
 
 将 PRD / 需求文档转换为可导入 XMind 的 Markdown 测试用例大纲。
 
@@ -18,8 +18,10 @@
 
 ```text
 prd-to-xmind-testcases/
-├── SKILL.md
+├── .gitignore
+├── LICENSE
 ├── README.md
+├── SKILL.md
 ├── references/
 │   ├── api-testcases-standard.md
 │   ├── general-testcases-standard.md
@@ -218,4 +220,5 @@ XMind 导入后会转换为：
 
 ## License
 
-如果你计划公开发布，建议根据自己的意愿补充许可证，例如 MIT、Apache-2.0 或其他许可证。
+MIT License. See [LICENSE](LICENSE).
+
